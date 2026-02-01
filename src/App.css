@@ -1,0 +1,96 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Todo app styles */
+.todo-item {
+  transform-origin: top center;
+}
+
+.todo-item {
+  animation: appear 260ms ease both;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(-6px) scale(0.995); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.todo-item.removing {
+  animation: disappear 200ms ease both;
+}
+
+@keyframes disappear {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.97) translateX(6px); }
+}
+
+/* Responsiveness tweaks */
+@media (max-width: 640px) {
+  .container { padding-left: 0.75rem; padding-right: 0.75rem; }
+}
+
+.line-through {
+  text-decoration: line-through;
+}
+
+/* Visual polish */
+body {
+  background: linear-gradient(180deg, #f8f5ff 0%, #fbfbff 100%);
+}
+
+.container { padding-left: 1rem; padding-right: 1rem; }
+
+.todo-item {
+  transition: box-shadow 180ms ease, transform 160ms ease;
+}
+.todo-item:hover { transform: translateY(-4px); box-shadow: 0 8px 24px rgba(99,102,241,0.08); }
+
+button:focus { outline: none; box-shadow: 0 0 0 4px rgba(124,58,237,0.12); }
+
+.shadow-2xl { box-shadow: 0 20px 40px rgba(20,18,86,0.06); }
+
+/* small bounce for add button on load */
+@keyframes popIn { from { transform: scale(.98); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+.mx-auto .flex .bg-violet-600 { animation: popIn 260ms ease; }
+
+
